@@ -1,0 +1,32 @@
+commit 71b1dac834bed7e1c21aaea52af519dc1f9f7dfc
+Author: lucas-trog <lat39@njit.edu>
+Date:   Mon Feb 16 19:56:16 2026 -0500
+
+    Revert "added the file additional.txt"
+    
+    This reverts commit 1c081a6c90f045549124fcf1048cb2a6949069cd.
+
+commit 1c081a6c90f045549124fcf1048cb2a6949069cd
+Author: lucas-trog <lat39@njit.edu>
+Date:   Sun Feb 15 20:01:45 2026 -0500
+
+    added the file additional.txt
+
+commit a0cef9c888fd3e3a9db023e6f4b5e76513ea1fbe
+Author: lucas-trog <lat39@njit.edu>
+Date:   Sun Feb 15 19:58:53 2026 -0500
+
+    changes to text content of hostname.txt
+
+commit d15bdb5552a8d814d7b4945c5917c2acd4e6bbe4
+Author: lucas-trog <lat39@njit.edu>
+Date:   Sun Feb 15 19:13:03 2026 -0500
+
+    added words to the os-release file
+
+commit d72b5a2a5369302e57661f27bdc3894aacbd85ad
+Author: lucas-trog <lat39@njit.edu>
+Date:   Sun Feb 15 19:04:06 2026 -0500
+
+    Copied Files to the Lab_3 directory; done for Lab 3 of class Intro to System Admin (NJIT)
+    initial commit
